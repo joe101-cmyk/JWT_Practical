@@ -85,6 +85,7 @@ app.post("/login", async (req, res) => {
             message: "User Found",
             email: user.email,
             accessToken: access_Token,
+            
         });
     } catch (err) {
         res.status(400).send({
